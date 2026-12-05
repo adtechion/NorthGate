@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Northgate Realty</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <div class="logo">Northgate<span>.</span>Realty</div>
+      <a class="call" href="tel:+910000000000">Call +91 00000 00000</a>
+    </div>
+    <div class="hero">
+      <h1>Find the address that fits your life.</h1>
+      <p>Northgate Realty helps families, investors and businesses buy, sell and rent property with clear advice and honest numbers.</p>
+      <svg class="skyline" viewBox="0 0 1000 150" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <g class="b2">
+          <rect x="40" y="60" width="90" height="90"/><rect x="250" y="30" width="70" height="120"/>
+          <rect x="520" y="50" width="100" height="100"/><rect x="760" y="20" width="80" height="130"/>
+        </g>
+        <g>
+          <rect x="0" y="90" width="60" height="60"/><rect x="130" y="40" width="100" height="110"/>
+          <rect x="330" y="70" width="90" height="80"/><rect x="430" y="10" width="80" height="140"/>
+          <rect x="630" y="75" width="110" height="75"/><rect x="850" y="55" width="90" height="95"/>
+          <rect x="940" y="95" width="60" height="55"/>
+        </g>
+        <g class="win">
+          <rect x="150" y="60" width="10" height="12"/><rect x="180" y="60" width="10" height="12"/><rect x="150" y="90" width="10" height="12"/>
+          <rect x="450" y="30" width="10" height="12"/><rect x="480" y="30" width="10" height="12"/><rect x="450" y="62" width="10" height="12"/><rect x="480" y="94" width="10" height="12"/>
+          <rect x="870" y="75" width="10" height="12"/><rect x="900" y="105" width="10" height="12"/><rect x="350" y="92" width="10" height="12"/>
+          <rect x="660" y="95" width="10" height="12"/><rect x="700" y="95" width="10" height="12"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<nav class="tabs" aria-label="Sections">
+  <div role="tablist">
+    <button role="tab" id="t-home" aria-controls="home" aria-selected="true">Home</button>
+    <button role="tab" id="t-about" aria-controls="about" aria-selected="false" tabindex="-1">About us</button>
+    <button role="tab" id="t-services" aria-controls="services" aria-selected="false" tabindex="-1">Services</button>
+    <button role="tab" id="t-properties" aria-controls="properties" aria-selected="false" tabindex="-1">Properties</button>
+    <button role="tab" id="t-faq" aria-controls="faq" aria-selected="false" tabindex="-1">FAQ</button>
+    <button role="tab" id="t-contact" aria-controls="contact" aria-selected="false" tabindex="-1">Contact</button>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <section role="tabpanel" id="home" aria-labelledby="t-home" class="active">
+    <h2>Real estate, handled with care</h2>
+    <p class="lead">From a first flat to a commercial portfolio, we guide each deal from search to signed papers.</p>
+    <div class="stats">
+      <div><b>15+</b><span>Years in the market</span></div>
+      <div><b>1,200</b><span>Properties sold and let</span></div>
+      <div><b>98%</b><span>Clients who recommend us</span></div>
+      <div><b>6</b><span>City offices</span></div>
+    </div>
+    <div class="grid">
+      <div class="card"><h3>Buy</h3><p>Verified listings, site visits arranged for you, and help comparing price, location and resale value.</p></div>
+      <div class="card"><h3>Sell</h3><p>A realistic valuation, professional photography and a marketing plan that reaches serious buyers.</p></div>
+      <div class="card"><h3>Rent</h3><p>Tenant screening, lease drafting and rent collection for owners. Ready-to-move homes for tenants.</p></div>
+    </div>
+  </section>
+
+  <section role="tabpanel" id="about" aria-labelledby="t-about">
+    <h2>About Northgate Realty</h2>
+    <p class="lead">We started in 2010 as a two-person office and grew by referrals from people we helped.</p>
+    <p>Our approach is simple: give every client the full picture, including costs, risks and alternatives, and let them decide. We work with residential, commercial and plotted land across the region and know each neighbourhood we sell in.</p>
+    <div class="grid team">
+      <div class="card"><div class="avatar">AM</div><h3>Aarav Mehta</h3><p>Founder and principal broker. Specialist in residential sales.</p></div>
+      <div class="card"><div class="avatar">PS</div><h3>Priya Sharma</h3><p>Head of leasing. Manages rentals for 200+ owners.</p></div>
+      <div class="card"><div class="avatar">RK</div><h3>Rohan Khanna</h3><p>Commercial advisor. Offices, retail and warehouse space.</p></div>
+    </div>
+  </section>
+
+  <section role="tabpanel" id="services" aria-labelledby="t-services">
+    <h2>What we do</h2>
+    <p class="lead">One team for every stage of a property deal.</p>
+    <div class="grid">
+      <div class="card"><h3>Residential sales</h3><p>Apartments, villas and independent floors, new and resale.</p></div>
+      <div class="card"><h3>Commercial leasing</h3><p>Offices, shops and warehouses matched to your budget and footfall needs.</p></div>
+      <div class="card"><h3>Property management</h3><p>Maintenance, rent collection and monthly reports for absentee owners.</p></div>
+      <div class="card"><h3>Valuation</h3><p>A written market valuation based on recent comparable sales.</p></div>
+      <div class="card"><h3>Legal and paperwork</h3><p>Title checks, agreements and registration support through partner lawyers.</p></div>
+      <div class="card"><h3>Investment advice</h3><p>Yield and growth comparisons for buyers building a portfolio.</p></div>
+    </div>
+  </section>
+
+  <section role="tabpanel" id="properties" aria-labelledby="t-properties">
+    <h2>Featured properties</h2>
+    <p class="lead">A sample of what we currently handle. Contact us for the full list.</p>
+    <div class="grid">
+      <div class="card listing"><div class="img"><span class="tag">For sale</span></div><div class="body"><div class="price">₹1.45 Cr</div><h3>3 BHK Apartment</h3><div class="meta">1,650 sq ft · Gated society · Park facing</div></div></div>
+      <div class="card listing"><div class="img"><span class="tag">For rent</span></div><div class="body"><div class="price">₹42,000 / month</div><h3>2 BHK Furnished Flat</h3><div class="meta">1,100 sq ft · Near metro · Parking</div></div></div>
+      <div class="card listing"><div class="img"><span class="tag">For sale</span></div><div class="body"><div class="price">₹3.2 Cr</div><h3>4 BHK Villa</h3><div class="meta">2,800 sq ft · Private garden · 2 car parks</div></div></div>
+      <div class="card listing"><div class="img"><span class="tag">For lease</span></div><div class="body"><div class="price">₹95,000 / month</div><h3>Office Space</h3><div class="meta">2,400 sq ft · Business district · Power backup</div></div></div>
+    </div>
+  </section>
+
+  <section role="tabpanel" id="faq" aria-labelledby="t-faq">
+    <h2>Common questions</h2>
+    <details><summary>Do you charge buyers a fee?</summary><p>Our brokerage terms are agreed in writing before any site visit, so you know the cost upfront.</p></details>
+    <details><summary>How long does a sale usually take?</summary><p>Well-priced homes in our areas typically sell within 45 to 90 days, depending on paperwork and financing.</p></details>
+    <details><summary>Can you help with home loans?</summary><p>We introduce you to partner banks and help you prepare documents. The loan decision stays with the lender.</p></details>
+    <details><summary>Do you manage properties for owners abroad?</summary><p>Yes. We handle tenants, repairs and rent collection, and send you a monthly statement.</p></details>
+  </section>
+
+  <section role="tabpanel" id="contact" aria-labelledby="t-contact">
+    <h2>Talk to us</h2>
+    <p class="lead">Visit an office, call, or email. We reply within one working day.</p>
+    <div class="contact">
+      <div class="card"><h3>Head office</h3><p>12 Northgate Plaza, Connaught Place<br>New Delhi 110001</p></div>
+      <div class="card"><h3>Reach us</h3><p>Phone: <a href="tel:+910000000000">+91 00000 00000</a><br>Email: <a href="mailto:hello@northgaterealty.example">hello@northgaterealty.example</a></p></div>
+      <div class="card"><h3>Opening hours</h3>
+        <dl class="hours"><dt>Mon – Fri</dt><dd>9:30 am – 7:00 pm</dd><dt>Saturday</dt><dd>10:00 am – 5:00 pm</dd><dt>Sunday</dt><dd>By appointment</dd></dl>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">© <span id="yr">2026</span> Northgate Realty. Sample details shown for illustration.</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
